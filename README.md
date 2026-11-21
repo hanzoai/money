@@ -1,5 +1,7 @@
 # money
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/money&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/money&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/money&ref=main&action=deploy)
+
 The one exact money type for Go — an `Amount` in a `Currency`, backed by
 [`hanzoai/decimal`](https://github.com/hanzoai/decimal) (**big.Int** fixed-point).
 
