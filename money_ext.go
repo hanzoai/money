@@ -9,7 +9,7 @@ import (
 	"math/big"
 	"strings"
 
-	"github.com/hanzoai/decimal"
+	"hanzo.ai/decimal"
 )
 
 // Allocate distributes the amount across the given integer ratios, summing EXACTLY to the

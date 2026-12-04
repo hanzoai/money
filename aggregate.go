@@ -2,7 +2,7 @@
 
 package money
 
-import "github.com/hanzoai/decimal"
+import "hanzo.ai/decimal"
 
 // Sum adds all amounts, which must share a currency (a zero-value operand is agnostic).
 // The empty sum is a zero-value Amount.

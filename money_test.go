@@ -3,7 +3,7 @@ package money
 import (
 	"testing"
 
-	"github.com/hanzoai/decimal"
+	"hanzo.ai/decimal"
 )
 
 func TestExactBilling(t *testing.T) {
