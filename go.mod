@@ -1,5 +1,5 @@
-module github.com/hanzoai/money
+module hanzo.ai/money
 
 go 1.23
 
-require github.com/hanzoai/decimal v0.1.2
+require hanzo.ai/decimal v0.1.3

@@ -5,7 +5,7 @@ package money
 import (
 	"strings"
 
-	"github.com/hanzoai/decimal"
+	"hanzo.ai/decimal"
 )
 
 // Exchange is an in-memory table of conversion rates. A rate from → to means one unit of

@@ -8,7 +8,7 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/hanzoai/decimal"
+	"hanzo.ai/decimal"
 )
 
 // pct is the exact rate for a whole percentage: 10 → 0.10.
